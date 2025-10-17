@@ -1,0 +1,142 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Space Mono', monospace;
+}
+
+body {
+  background-color: hsl(185, 41%, 84%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: white;
+  display: flex;
+  padding: 2rem;
+  border-radius: 1rem;
+  gap: 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  max-width: 860px;
+}
+
+.left, .right {
+  flex: 1;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  color: hsl(186, 14%, 43%);
+  margin-bottom: 0.5rem;
+}
+
+.input-container {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.input-container span {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: hsl(186, 14%, 43%);
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem 1rem 0.5rem 2rem;
+  text-align: right;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: hsl(183, 100%, 15%);
+  background-color: hsl(189, 41%, 97%);
+  border: none;
+  border-radius: 0.3rem;
+}
+
+.tip-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tip-btn {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 0.3rem;
+  font-size: 1.2rem;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tip-btn:hover {
+  background-color: hsl(172, 67%, 45%);
+}
+
+#custom-tip {
+  text-align: center;
+}
+
+.right {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  border-radius: 0.8rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.result-row p {
+  font-weight: 700;
+}
+
+.result-row span {
+  font-size: 0.9rem;
+  color: hsl(184, 14%, 56%);
+}
+
+h2 {
+  font-size: 2rem;
+  color: hsl(172, 67%, 45%);
+}
+
+.reset-btn {
+  width: 100%;
+  background-color: hsl(172, 67%, 45%);
+  border: none;
+  color: hsl(183, 100%, 15%);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.8rem;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn:disabled {
+  background-color: hsl(183, 94%, 25%);
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.active{
+    background: hsl(172, 67%, 45%);
+}
